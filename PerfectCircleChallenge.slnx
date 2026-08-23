@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="PerfectCircleChallenge.vcxproj" />
+  <Project Path="PerfectCircleChallenge.vcxproj" Id="4a787f7e-3f46-4764-a239-ecff9bce6b28" />
 </Solution>
