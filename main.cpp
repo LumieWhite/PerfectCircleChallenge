@@ -2,19 +2,9 @@
 #include <stdio.h>
 #include <unordered_map>
 
-#include "data.h"
-#include "init.h"
-#include "object.h"
-
-
-
-
 int main()
 {
-
-    Init().init();
-
-    sf::RenderWindow window(sf::VideoMode({ Config::WIDTH, Config::HEIGHT }), "SFML works!");
+    sf::RenderWindow window(sf::VideoMode({1600, 900}), "SFML works!");
     sf::CircleShape shape(200.f);
     shape.setFillColor(sf::Color::Green);
 
@@ -28,11 +18,6 @@ int main()
 
         window.clear();
         window.draw(shape);
-
-        for (auto& [id, obj] : Data::objects) {
-            obj->draw();
-        }
-
         window.display();
     }
 }
