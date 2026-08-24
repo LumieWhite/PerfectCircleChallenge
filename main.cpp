@@ -1,9 +1,17 @@
 #include <SFML/Graphics.hpp>
 #include <stdio.h>
 #include <unordered_map>
+#include "data.h"
+#include "init.h"
+#include "logic.h"
 
 int main()
 {
+    Init init;
+    init.init();
+
+    Logic logic;
+
     sf::RenderWindow window(sf::VideoMode({1600, 900}), "SFML works!");
     sf::CircleShape shape(200.f);
     shape.setFillColor(sf::Color::Green);
@@ -16,8 +24,7 @@ int main()
                 window.close();
         }
 
-        window.clear();
-        window.draw(shape);
-        window.display();
+        logic.update(window);
+
     }
 }
